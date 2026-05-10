@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/styles.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Play:wght@400;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+		<script src="js/main.js" defer></script>
+		<!-- defer атрибут что будет загружаться в конце -->
+	</head>
+	<body>
+		<header class="header">
+			<div class="container">
+				<div class="header__inner">
+					<div class="logo header__logo">
+						<a href="#" class="logo__link">@advoproverkа</a>
+					</div>
+
+					<nav class="menu header__menu">
+						<ul class="menu__list">
+							<li class="menu__item">
+								<a href="#" class="menu__link">Что даёт проверка?</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">Как происходит проверка</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">Отзывы</a>
+							</li>
+							<li class="menu__item">
+								<a href="#" class="menu__link">FAQ</a>
+							</li>
+						</ul>
+					</nav>
+
+					<div class="contacts header__contacts">
+						<a href="tel:+79876543210" class="contacts__link">
+							<span class="contacts__icon">
+								<svg
+									width="14"
+									height="14"
+									viewBox="0 0 14 14"
+									fill="none"
+									xmlns="http://www.w3.org/2000/svg"
+								>
+									<path
+										d="M13.6007 9.8929L10.5382 8.58037C10.4074 8.52462 10.262 8.51287 10.1239 8.5469C9.98579 8.58092 9.8625 8.65889 9.77255 8.76905L8.41628 10.4261C6.28773 9.42252 4.57474 7.70953 3.57116 5.58098L5.22822 4.22471C5.3386 4.13493 5.41673 4.01164 5.45077 3.87349C5.48481 3.73534 5.47292 3.58986 5.41689 3.45907L4.10437 0.396517C4.04287 0.255532 3.93411 0.140423 3.79684 0.0710381C3.65957 0.001653 3.50239 -0.017659 3.3524 0.016432L0.508603 0.672694C0.363998 0.706086 0.234981 0.787506 0.14261 0.903666C0.0502382 1.01983 -3.3311e-05 1.16387 1.65602e-08 1.31228C1.65602e-08 8.32607 5.68486 14 12.6877 14C12.8362 14.0001 12.9803 13.9499 13.0965 13.8575C13.2127 13.7651 13.2942 13.636 13.3276 13.4914L13.9838 10.6476C14.0177 10.4969 13.998 10.3391 13.9281 10.2013C13.8581 10.0636 13.7424 9.95451 13.6007 9.8929Z"
+										fill="white"
+									/>
+								</svg>
+							</span>
+							<span class="contacts__phone">+7 987 654-32-10</span>
+						</a>
+						<button class="button header__button modal--window">Обратный звонок</button>
+					</div>
+
+					<button class="button button__burger">
+						<div class="burger__line"></div>
+						<div class="burger__line"></div>
+						<div class="burger__line"></div>
+					</button>
+				</div>
+			</div>
+			<div class="mobile__menu"></div>
+		</header>
+
+		<section class="section banner">
+			<div class="container">
+				<div class="banner__inner">
+					<div class="banner__content">
+						<div class="banner__subtitle">автономная некоммерческая организация</div>
+						<div class="banner__title">Национальная рейтинговая юридическая система</div>
+
+						<div class="banner__list">
+							<!-- Заменил items на list -->
+							<div class="banner__item">
+								<div class="banner__icon">
+									<!-- Единственное число -->
+									<svg
+										width="18"
+										height="18"
+										viewBox="0 0 18 18"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<circle cx="9" cy="9" r="9" fill="#0263B2" />
+										<path d="M5 8.5L8 11.5L13 6.5" stroke="white" stroke-width="1.5" />
+									</svg>
+								</div>
+								<div class="banner__text">
+									Подбор адвокатов
+									<br />
+									по специализации
+								</div>
+							</div>
+
+							<div class="banner__item">
+								<div class="banner__icon">
+									<svg
+										width="18"
+										height="18"
+										viewBox="0 0 18 18"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<circle cx="9" cy="9" r="9" fill="#0263B2" />
+										<path d="M5 8.5L8 11.5L13 6.5" stroke="white" stroke-width="1.5" />
+									</svg>
+								</div>
+								<div class="banner__text">
+									Проверка результатов адвокатов по базам судебных решений
+								</div>
+							</div>
+						</div>
+
+						<div class="banner__actions">
+							<!-- Было btn, лучше actions или buttons -->
+							<button class="button banner__button button--default">Бесплатно проверить</button>
+							<button class="button banner__button button--default">
+								Подобрать юриста/адвоката
+							</button>
+						</div>
+					</div>
+					<div class="banner__image-wrapper">
+						<!-- Более понятное именование -->
+						<img src="images/img/banner.webp" alt="Юридическая система" class="banner__image" />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section selection">
+			<div class="container">
+				<div class="selection__title title--default">
+					Как выбрать такого юриста или адвоката, который выиграет суд?
+				</div>
+				<div class="selection__list">
+					<div class="selection__item">
+						<div class="selection__box">
+							<div class="selection__icon">
+								<img class="selection__img" src="images/icons/selection/1.svg" alt="Иконка опыта" />
+							</div>
+							<div class="selection__text">
+								Выбирайте юристов с подтверждённым
+								<span>судебным опытом</span>
+							</div>
+						</div>
+						<div class="selection__subtext">
+							проведших много судебных процессов. Сравнивайте, какие юристы, не на словах,
+							а в реальности, имеют больший судебный опыт.
+						</div>
+					</div>
+					<div class="selection__item">
+						<div class="selection__box">
+							<div class="selection__icon">
+								<img class="selection__img" src="images/icons/selection/2.svg" alt="Иконка опыта" />
+							</div>
+							<div class="selection__text">
+								Выбирайте юристов с наибольшим % побед
+								<span>в судебных процессах</span>
+							</div>
+						</div>
+						<div class="selection__subtext">
+							стаж, опыт, офис, костюм, связи и рекомендации — это не главное. Главное — выигрывает
+							юрист суды или проигрывает. Какой % дел он выиграл
+						</div>
+					</div>
+					<div class="selection__item">
+						<div class="selection__box">
+							<div class="selection__icon">
+								<img class="selection__img" src="images/icons/selection/3.svg" alt="Иконка опыта" />
+							</div>
+							<div class="selection__text">
+								Выбирайте юристов со специальзицией в 
+								<span>нужном Вам вопросе</span>
+							</div>
+						</div>
+						<div class="selection__subtext">
+							в каждой категории дел есть свои нюансы, познаваемые только на практике. Арбитражные
+							споры отличаются от уголовных, бракоразводные — от наследственных.
+						</div>
+					</div>
+				</div>
+				<div class="selection__actions">
+					<button class="button selection__button button--default">Бесплатно проверить</button>
+					<button class="button selection__button button--default">
+						Подобрать юриста/адвоката
+					</button>
+				</div>
+			</div>
+		</section>
+
+		<section class="risk">
+			<div class="container">
+				<div class="risk__title title--default">
+					Что будет, если не правильно выбрать юриста или адвоката?
+				</div>
+				<div class="risk__list">
+					<div class="risk__item">
+						<div class="risk__icon">
+							<img src="images/icons/risk/1.svg" alt="" />
+						</div>
+						<div class="risk__content">
+							<div class="risk__subtitle">
+								Достаточная вероятность выбрать юриста, который
+								<span>проиграет суд</span>
+							</div>
+							<div class="risk__text">
+								потому что, по статистике, этот юрист чаще проигрывает суды, чем выигрывает.
+								Или потому что, а реальности, юрист провёл мало судов и не имеет достаточного опыта.
+								Или потому что он не специализируется (разбирается только теоретически) в делах
+								нужной категории
+							</div>
+						</div>
+					</div>
+					<div class="risk__item">
+						<div class="risk__icon">
+							<img src="images/icons/risk/2.svg" alt="" />
+						</div>
+						<div class="risk__content">
+							<div class="risk__subtitle">
+								Большая вероятность заплатить юристу или адвокату дороже, чем
+							</div>
+							<div class="risk__text">
+								реальная рыночная стоимость этого специалиста. Дороже должны стоить услуги юриста
+								более высокой квалификации, более опытного, а глвное — того, кто чаще выигрывает.
+								Но сейчас это не так — стоимость услуг зависит от офиса, от умения продавать,
+								но не от результатов.
+							</div>
+						</div>
+					</div>
+					<div class="risk__item">
+						<div class="risk__icon">
+							<img src="images/icons/risk/3.svg" alt="" />
+						</div>
+						<div class="risk__content">
+							<div class="risk__subtitle">
+								Некотарая вероятность столкнуться
+								<span>с мошенничеством</span>
+							</div>
+							<div class="risk__text">
+								в самых разных видах. От обещания 100% успеха, а потом формального выполнения своих
+								обязательств, без задачи выиграть суд, до предложения коррупционных схем
+								(в реальности деньги уйдут в корман мошенника).
+							</div>
+						</div>
+					</div>
+					<div class="risk__item">
+						<div class="risk__icon">
+							<img src="images/icons/risk/4.svg" alt="" />
+						</div>
+						<div class="risk__content">
+							<!-- <div class="risk__title">
+								Некотарая вероятность столкнуться
+								<span>с мошенничеством</span>
+							</div> -->
+							<div class="risk__text warning">
+								Но все это можно проверить заранее, по базам судебных решений!
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="process">
+			<div class="container">
+				<div class="process__title title--default">Как происходит подбор и проверка юристов?</div>
+				<div class="process__inner">
+					<div class="process__img">
+						<img
+							class="process__images"
+							src="images/img/process.webp"
+							alt="Подбор и проверка юристов"
+						/>
+						<div class="button__layout">
+							<div class="button process__button button--default">Бесплатно проверить</div>
+						</div>
+					</div>
+					<div class="process__content">
+						<div class="process__items">
+							<div class="process__item process__item--step">
+								<div class="process__item-number">1</div>
+
+								<div class="process__item-box">
+									<div class="process__item-title">Вы сообщаете общую информацию о проблеме</div>
+
+									<div class="process__text">
+										например "на меня подали в суд", или "я хочу подать в суд", или "на меня завели
+										уголовное дело". Подробно описывать все обстоятельства нет необходимости, так
+										как анализировать нюансы и обстоятельства будет уже один из одобренных Вами
+										юристов.
+									</div>
+								</div>
+							</div>
+							<div class="process__item process__item--step">
+								<div class="process__item-number">2</div>
+
+								<div class="process__item-box">
+									<div class="process__item-title">Мы проводим аналитику и предоставляем Вам</div>
+
+									<div class="process__text">
+										аналитические справки по нескольким юристам или адвокатам, имеющих наибольшее
+										число проведенных судебных процессов по делам вашей категории, и имеющих
+										наибольший % выигранных аналогичных дел.
+									</div>
+								</div>
+							</div>
+							<div class="process__item">
+								<div class="process__item-number">3</div>
+
+								<div class="process__item-box">
+									<div class="process__item-title">
+										Вы самостоятельно, или с нашей помощью, связываетесь с одобренным Вами юристом
+										или адвокатом
+									</div>
+
+									<div class="process__text process__possible">Дополнительно возможно:</div>
+									<div class="process__sublist">
+										<div class="process__subitem">
+											<div class="process__subitem-icon">
+												<svg
+													width="12"
+													height="8"
+													viewBox="0 0 12 8"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+												>
+													<path
+														d="M0.519409 2.94102L4.26941 6.54102L10.5194 0.541016"
+														stroke="#0263B2"
+														stroke-width="1.5"
+													/>
+												</svg>
+											</div>
+											<div class="process__subitem-text">
+												Подбор юристов в нужной ценовой категории;
+											</div>
+										</div>
+										<div class="process__subitem">
+											<div class="process__subitem-icon">
+												<svg
+													width="12"
+													height="8"
+													viewBox="0 0 12 8"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+												>
+													<path
+														d="M0.519409 2.94102L4.26941 6.54102L10.5194 0.541016"
+														stroke="#0263B2"
+														stroke-width="1.5"
+													/>
+												</svg>
+											</div>
+											<div class="process__subitem-text">
+												Помощь в заключении договора с выбранным;
+											</div>
+										</div>
+										<div class="process__subitem">
+											<div class="process__subitem-icon">
+												<svg
+													width="12"
+													height="8"
+													viewBox="0 0 12 8"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+												>
+													<path
+														d="M0.519409 2.94102L4.26941 6.54102L10.5194 0.541016"
+														stroke="#0263B2"
+														stroke-width="1.5"
+													/>
+												</svg>
+											</div>
+											<div class="process__subitem-text">
+												Проведение предварительных переговоров с выбранными адвокатами (кто из них
+												готов взяться на приемлемых для Вас условиях);
+											</div>
+										</div>
+										<div class="process__subitem">
+											<div class="process__subitem-icon">
+												<svg
+													width="12"
+													height="8"
+													viewBox="0 0 12 8"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+												>
+													<path
+														d="M0.519409 2.94102L4.26941 6.54102L10.5194 0.541016"
+														stroke="#0263B2"
+														stroke-width="1.5"
+													/>
+												</svg>
+											</div>
+											<div class="process__subitem-text">
+												Дополнительный независимый анализ судебной практики и прогноз шансов на
+												выигрышь от аналитиков и юристов-экспертов нашего сервиса.
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section rating">
+			<div class="container">
+				<div class="rating__title title--default">Национальная Рейтинговая Юридическая Система</div>
+				<div class="rating__inner">
+					<div class="rating__content">
+						<p>
+							Большинство решений судов сразу стали оцифровываться, и попадать в открытые базы
+							решений судов. Решения судов, за исключением некоторых категорий, относящихся к строго
+							конфиденциальным, теперь публикуются. Крупный бизнес и серьёзные юридические компании
+							подробно анализируют судебную практику. Без специального софта чаще всего невозможно
+							определить дела, которые вёл юрист или адвокат. Кроме того, опытный юрист или адвокат
+							за 10 лет проводит десятки, а иногда и сотни судов, поэтому анализ затруднителен
+							без специального программного обеспечения и компетентных аналитиков и юристов.
+							АНО «Национальная Рейтинговая Юридическая Система» разработало и успешно применяет
+							технологию анализа судебных решений, доступных в государственных базах судебных
+							решений. Наша технология позволяет получить по юристу или адвокату информацию
+							различной глубины, в зависимости от запроса.
+						</p>
+					</div>
+					<div class="rating__stats">
+						<div class="rating__subtitle">Статистика рейтинговой юридической системы:</div>
+						<div class="rating__grid">
+							<div class="rating__item">
+								<div class="rating__item-icon">
+									<img src="images/icons/30years.svg" alt="" />
+								</div>
+								<div class="rating__item-content">
+									<div class="rating__item-title">30 лет назад</div>
+									<div class="rating__item-text">
+										существовали только разрозненные бумажные архивы
+									</div>
+								</div>
+							</div>
+							<div class="rating__item">
+								<div class="rating__item-icon">
+									<img src="images/icons/20years.svg" alt="" />
+								</div>
+								<div class="rating__item-content">
+									<div class="rating__item-title">20 лет назад</div>
+									<div class="rating__item-text">
+										сборники законов появились в интернете и на CD-дисках
+									</div>
+								</div>
+							</div>
+							<div class="rating__item">
+								<div class="rating__item-icon">
+									<img src="images/icons/10years.svg" alt="" />
+								</div>
+								<div class="rating__item-content">
+									<div class="rating__item-title">10 лет назад</div>
+									<div class="rating__item-text">
+										в электронных базах начали публиковаться многие решения судов
+									</div>
+								</div>
+							</div>
+							<div class="rating__item">
+								<div class="rating__item-icon">
+									<img src="images/icons/10years.svg" alt="" />
+								</div>
+								<div class="rating__item-content">
+									<div class="rating__item-title">Сейчас</div>
+									<div class="rating__item-text">
+										98% судебных решений оцифровываются, публикуются, доступны
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section reviews">
+			<div class="container">
+				<div class="reviews__title title--default">Отзывы</div>
+				<div class="reviews__inner">
+					<div class="swiper reviewsSwiper">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide reviews__slide">
+								<div class="reviews__content">
+									<div class="reviews__subtitle">Благодаря сервису не попала к мошенникам!</div>
+									<div class="reviews__text">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+								<div class="reviews__items">
+									<div class="reviews__item">
+										<div class="reviews__name">Наталья Викторовна</div>
+										<div class="reviews__data">11.10.2021</div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide reviews__slide">
+								<div class="reviews__content">
+									<div class="reviews__subtitle">Только младая поросль матереет</div>
+									<div class="reviews__text">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+								<div class="reviews__items">
+									<div class="reviews__item">
+										<div class="reviews__name">Наталья Викторовна</div>
+										<div class="reviews__data">11.10.2021</div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide reviews__slide">
+								<div class="reviews__content">
+									<div class="reviews__subtitle">
+										Финансовый мир очнулся: звук клавиш печатной машинки стал нашим флагом в борьбе
+										с ложью
+									</div>
+									<div class="reviews__text reviews__text--long">
+										Для современного мира синтетическое тестирование выявляет срочную потребность
+										дальнейших направлений развития. Высокий уровень вовлечения представителей
+										целевой аудитории является чётким.
+									</div>
+								</div>
+								<div class="reviews__items">
+									<div class="reviews__item">
+										<div class="reviews__name">Наталья Викторовна</div>
+										<div class="reviews__data">11.10.2021</div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide reviews__slide">
+								<div class="reviews__content">
+									<div class="reviews__subtitle">Только младая поросль матереет</div>
+									<div class="reviews__text">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+								<div class="reviews__items">
+									<div class="reviews__item">
+										<div class="reviews__name">Наталья Викторовна</div>
+										<div class="reviews__data">11.10.2021</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="navigated">
+							<div class="reviews-button-prev">
+								<img src="images/icons/arrow_left.svg" alt="Назад" />
+							</div>
+							<div class="reviews-pagination"></div>
+							<div class="reviews-button-next">
+								<img src="images/icons/arrow_right.svg" alt="Вперед" />
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="reviews__decore"></div>
+			</div>
+			<div class="reviews__actions">
+				<button class="button reviews__button button--default">Проверить бесплатно</button>
+			</div>
+		</section>
+
+		<section class="questions">
+			<div class="container">
+				<div class="questions__title title--default">Частые вопросы</div>
+
+				<div class="accordion__group">
+					<div class="accordion__items">
+						<div class="accordion__item">
+							<div class="accordion__item-header">
+								<div class="accordion__item-title">
+									Почему я раньше не слышал об этой технологии?
+								</div>
+								<div class="accordion__item-icon">
+									<svg
+										width="14"
+										height="8"
+										viewBox="0 0 14 8"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M0.530273 0.530273L6.53027 6.53027L12.5303 0.530273"
+											stroke="black"
+											stroke-width="1.5"
+										/>
+									</svg>
+								</div>
+							</div>
+							<div class="accordion__item-content">
+								<div class="accordion__item-inner">
+									<div class="accordion__item-description">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="accordion__item">
+							<div class="accordion__item-header">
+								<div class="accordion__item-title">Это действительно бесплатно?</div>
+								<div class="accordion__item-icon">
+									<svg
+										width="14"
+										height="8"
+										viewBox="0 0 14 8"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M0.530273 0.530273L6.53027 6.53027L12.5303 0.530273"
+											stroke="black"
+											stroke-width="1.5"
+										/>
+									</svg>
+								</div>
+							</div>
+							<div class="accordion__item-content">
+								<div class="accordion__item-inner">
+									<div class="accordion__item-description">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="accordion__item">
+							<div class="accordion__item-header">
+								<div class="accordion__item-title">
+									А если мне необходим более подробный анализ?
+								</div>
+								<div class="accordion__item-icon">
+									<svg
+										width="14"
+										height="8"
+										viewBox="0 0 14 8"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M0.530273 0.530273L6.53027 6.53027L12.5303 0.530273"
+											stroke="black"
+											stroke-width="1.5"
+										/>
+									</svg>
+								</div>
+							</div>
+							<div class="accordion__item-content">
+								<div class="accordion__item-inner">
+									<div class="accordion__item-description">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="accordion__item">
+							<div class="accordion__item-header">
+								<div class="accordion__item-title">
+									Как я проверю что адвокат или юрист действительно участвовал в тех судах, которые
+									указаны в аналитической справке?
+								</div>
+								<div class="accordion__item-icon">
+									<svg
+										width="14"
+										height="8"
+										viewBox="0 0 14 8"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M0.530273 0.530273L6.53027 6.53027L12.5303 0.530273"
+											stroke="black"
+											stroke-width="1.5"
+										/>
+									</svg>
+								</div>
+							</div>
+							<div class="accordion__item-content">
+								<div class="accordion__item-inner">
+									<div class="accordion__item-description">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="accordion__item">
+							<div class="accordion__item-header">
+								<div class="accordion__item-title">
+									А если я не понимаю к какой категории относится дело?
+								</div>
+								<div class="accordion__item-icon">
+									<svg
+										width="14"
+										height="8"
+										viewBox="0 0 14 8"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M0.530273 0.530273L6.53027 6.53027L12.5303 0.530273"
+											stroke="black"
+											stroke-width="1.5"
+										/>
+									</svg>
+								</div>
+							</div>
+							<div class="accordion__item-content">
+								<div class="accordion__item-inner">
+									<div class="accordion__item-description">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="accordion__item">
+							<div class="accordion__item-header">
+								<div class="accordion__item-title">
+									А если нужно проверить юриста, не учавствующего в судах?
+								</div>
+								<div class="accordion__item-icon">
+									<svg
+										width="14"
+										height="8"
+										viewBox="0 0 14 8"
+										fill="none"
+										xmlns="http://www.w3.org/2000/svg"
+									>
+										<path
+											d="M0.530273 0.530273L6.53027 6.53027L12.5303 0.530273"
+											stroke="black"
+											stroke-width="1.5"
+										/>
+									</svg>
+								</div>
+							</div>
+							<div class="accordion__item-content">
+								<div class="accordion__item-inner">
+									<div class="accordion__item-description">
+										Ещё 25–30 лет назад юристы отслеживали изменения в законодательстве покупая
+										бумажные сборники законов, и выписывая специальные газеты, в которых
+										публиковались свежие изменения в законодательстве
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="check">
+			<div class="container">
+				<div class="check__title title--default">Проверь бесплатно юриста или адвоката</div>
+				<div class="check__inner">
+					<form class="check__form">
+						<div class="check__form-item">
+							<input
+								class="check__input"
+								id="lawyer-name"
+								name="lawyer-name"
+								type="text"
+								placeholder="ФИО юриста или адвоката"
+								required
+							/>
+						</div>
+						<div class="check__form-item">
+							<input
+								class="check__input"
+								id="case-category"
+								name="case-category"
+								type="text"
+								placeholder="Категория дела (своими словами)"
+								required
+							/>
+						</div>
+						<div class="check__form-item">
+							<input
+								class="check__input"
+								id="email"
+								name="email"
+								type="email"
+								placeholder="Email для получения аналитической справки"
+								required
+							/>
+						</div>
+						<div class="check__form-item">
+							<input
+								class="check__input"
+								id="user-name"
+								name="user-name"
+								type="text"
+								placeholder="Ваше имя"
+								required
+							/>
+						</div>
+						<div class="check__form-item">
+							<input
+								class="check__input"
+								id="phone"
+								name="phone"
+								type="tel"
+								placeholder="Ваш телефон"
+								required
+							/>
+						</div>
+						<button class="button check__button button--default" type="submit" disabled>
+							Проверить бесплатно
+						</button>
+					</form>
+					<div class="check__image-wrapper">
+						<img src="images/img/check.webp" alt="Проверка юриста" class="check__image" />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__top">
+					<a href="#" class="footer__logo">@advoproverka</a>
+					<ul class="footer__menu">
+						<li class="footer__menu-item">
+							<a href="#" class="footer__menu-link">Что даёт проверка?</a>
+						</li>
+						<li class="footer__menu-item">
+							<a href="#" class="footer__menu-link">Как происходит проверка</a>
+						</li>
+						<li class="footer__menu-item"><a href="#" class="footer__menu-link">Отзывы</a></li>
+						<li class="footer__menu-item"><a href="#" class="footer__menu-link">FAQ</a></li>
+					</ul>
+					<div class="footer__socials">
+						<a href="#" class="footer__social-link footer__social-link--vk" aria-label="VK">
+							<img src="images/icons/social/vk.svg" alt="">
+						</a>
+						<a
+							href="#"
+							class="footer__social-link footer__social-link--twitter"
+							aria-label="Twitter"
+						><img src="images/icons/social/twit.svg" alt=""></a>
+						<a
+							href="#"
+							class="footer__social-link footer__social-link--facebook"
+							aria-label="Facebook"
+						><img src="images/icons/social/fas.svg" alt=""></a>
+						<a
+							href="#"
+							class="footer__social-link footer__social-link--telegram"
+							aria-label="Telegram"
+						><img src="images/icons/social/teleg.svg" alt=""></a>
+					</div>
+				</div>
+				<div class="footer__middle">
+					<div class="footer__column">
+						<div class='footer__column-item'>
+							<div class="footer__icon">
+								<svg
+									width="10"
+									height="13"
+									viewBox="0 0 10 13"
+									fill="none"
+									xmlns="http://www.w3.org/2000/svg"
+								>
+									<path
+										fill-rule="evenodd"
+										clip-rule="evenodd"
+										d="M0 4.93567C0 2.21008 2.20953 0 4.93567 0C7.6618 0 9.87134 2.21008 9.87134 4.93567C9.87134 6.80025 9.04817 8.52225 8.13398 9.87134C7.21485 11.2204 6.16739 12.2459 5.63763 12.7285C5.23674 13.0905 4.63459 13.0905 4.23371 12.7285C3.70394 12.2459 2.65649 11.2204 1.73735 9.87134C0.82316 8.52225 0 6.80025 0 4.93567ZM4.93567 2.74219C3.72423 2.74219 2.74203 3.72384 2.74203 4.93582C2.74203 6.1478 3.72423 7.12945 4.93567 7.12945C6.1471 7.12945 7.12929 6.1478 7.12929 4.93582C7.12929 3.72384 6.1471 2.74219 4.93567 2.74219Z"
+										fill="#B20237"
+									/>
+								</svg>
+							</div>
+							<div class="footer__address">Москва, ул. Мастеркова, д.4</div>
+						</div>
+						<a href='#' class="footer__column-link">Политика конфиденциальности</a>
+					</div>
+					<div class="footer__contacts">
+						<a href="tel:+74951180830" class="footer__phone">+7 495 118-08-30</a>
+						<a href="tel:+88007072467" class="footer__phone">+8 800 707-24-67</a>
+					</div>
+				</div>
+				<div class="footer__bottom">
+					<div class="footer__copyright">
+						© АНО Национальная Рейтинговая Юридическая Система 2019–2021
+					</div>
+					<div class="footer__ogrn">ОГРН 1197700008835</div>
+				</div>
+			</div>
+		</footer>
+
+		<div class="overlay"></div>
+
+		<div class="modal modal__wrapper">
+			<div class="modal__dialog">
+				<div class="modal__header">
+					<div class="modal__title">Обратный звонок</div>
+					<div class="modal__close"><i class="ri-close-line"></i></div>
+				</div>
+				<div class="modal__body">
+					<form class="modal__form">
+						<div class="form__item">
+							<label class="form__title form__title--required" for="modal-name">Ваше имя:</label>
+							<input
+								class="form__input input"
+								id="modal-name"
+								name="username"
+								type="text"
+								placeholder="Иван"
+								required
+							/>
+						</div>
+						<div class="form__item">
+							<label class="form__title form__title--required" for="modal-phone">
+								Номер телефона:
+							</label>
+							<input
+								class="form__input input"
+								id="modal-phone"
+								name="phone"
+								placeholder="+7(949) 000-00-00"
+								required
+							/>
+						</div>
+						<button class="button modal__button" type="submit" disabled>Отправить</button>
+					</form>
+				</div>
+			</div>
+		</div>
+	</body>
+	<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+	<script src="https://unpkg.com/imask"></script>
+</html>
